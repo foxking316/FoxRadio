@@ -1,0 +1,8 @@
+{
+  "schema": "vise.mod.v1",
+  "id": "FoxRadio",
+  "name": "狐狸的电台 Fox Radio (Public Clean)",
+  "version": "1.1.0-public",
+  "entry": "scripts/main.luau",
+  "load_order": 0
+}
